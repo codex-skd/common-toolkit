@@ -1,0 +1,31 @@
+accessWidener v2 official
+
+# Converted from META-INF/accesstransformer.cfg (NeoForge -> Fabric access widener).
+accessible field net/minecraft/world/item/crafting/RecipeManager recipes Lnet/minecraft/world/item/crafting/RecipeMap;
+# Skipped: RecipeManager.byName does not exist in the 26.2 Mojang-named jar (NeoForge-only field).
+accessible field net/minecraft/world/level/storage/loot/LootPool$Builder entries Lcom/google/common/collect/ImmutableList$Builder;
+accessible field net/minecraft/world/level/storage/loot/LootPool$Builder conditions Lcom/google/common/collect/ImmutableList$Builder;
+accessible field net/minecraft/world/level/storage/loot/LootPool$Builder functions Lcom/google/common/collect/ImmutableList$Builder;
+# Skipped: StateHolder.instance does not exist in the 26.2 Mojang-named jar (NeoForge-patched field).
+accessible field net/minecraft/world/level/block/state/StateDefinition owner Ljava/lang/Object;
+mutable field net/minecraft/world/level/block/state/StateDefinition owner Ljava/lang/Object;
+accessible class net/minecraft/network/chat/TextColor
+extendable class net/minecraft/network/chat/TextColor
+accessible field net/minecraft/network/chat/TextColor NAMED_COLORS Ljava/util/Map;
+mutable field net/minecraft/network/chat/TextColor NAMED_COLORS Ljava/util/Map;
+accessible method net/minecraft/network/chat/TextColor <init> (ILjava/lang/String;)V
+accessible method net/minecraft/world/inventory/AbstractContainerMenu updateDataSlotListeners (II)V
+accessible field net/minecraft/world/item/alchemy/PotionBrewing potionMixes Ljava/util/List;
+mutable field net/minecraft/world/item/alchemy/PotionBrewing potionMixes Ljava/util/List;
+accessible field net/minecraft/world/item/alchemy/PotionBrewing containerMixes Ljava/util/List;
+mutable field net/minecraft/world/item/alchemy/PotionBrewing containerMixes Ljava/util/List;
+accessible class net/minecraft/world/item/alchemy/PotionBrewing$Mix
+accessible method net/minecraft/world/item/alchemy/PotionBrewing$Mix <init> (Lnet/minecraft/core/Holder;Lnet/minecraft/world/item/crafting/Ingredient;Lnet/minecraft/core/Holder;)V
+accessible field net/minecraft/client/gui/screens/Screen font Lnet/minecraft/client/gui/Font;
+accessible class net/minecraft/world/level/block/entity/BlockEntityType$BlockEntitySupplier
+accessible method net/minecraft/world/level/block/entity/BlockEntityType <init> (Lnet/minecraft/world/level/block/entity/BlockEntityType$BlockEntitySupplier;Ljava/util/Set;)V
+accessible method net/minecraft/core/particles/SimpleParticleType <init> (Z)V
+accessible field net/minecraft/client/gui/screens/inventory/AbstractContainerScreen leftPos I
+accessible field net/minecraft/tags/TagEntry id Lnet/minecraft/resources/Identifier;
+accessible field net/minecraft/tags/TagEntry tag Z
+accessible field net/minecraft/tags/TagEntry required Z

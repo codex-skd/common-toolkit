@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "common_toolkit",
+	"version": "${version}",
+	"name": "Common Toolkit",
+	"description": "A library mod providing shared developer utilities: configuration, networking helpers, dynamic JSON-driven registries with client sync, weighted gear/brewing-mix systems, and creative tab filling.",
+	"authors": [
+		"Stalking Dragons"
+	],
+	"contributors": [
+		"Shadows_of_Fire - original Placebo author (MIT License), see NOTICE.md"
+	],
+	"contact": {
+		"sources": "https://github.com/codex-skd/common-toolkit"
+	},
+	"license": "LGPL-2.1-or-later",
+	"icon": "assets/common_toolkit/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.skd.commontoolkit.CommonToolkit"
+		],
+		"client": [
+			"com.skd.commontoolkit.CommonToolkitClient"
+		]
+	},
+	"mixins": [
+		"common_toolkit.mixins.json"
+	],
+	"accessWidener": "common_toolkit.accesswidener",
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
